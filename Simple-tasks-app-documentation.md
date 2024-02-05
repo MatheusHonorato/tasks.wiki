@@ -24,6 +24,23 @@ Task List app is a simple application to help users manage their daily tasks eff
 
 ## Use cases
 
+### Authentication
+***
+
+#### Login
+##### Actor: User
+##### Basic flow:
+1. Fill in the **e-mail**, **password** fields on the form;
+2. Click the "Login" button.
+
+***
+
+#### Registration
+##### Actor: User
+##### Basic flow:
+1. Fill in the **e-mail**, **password** fields on the form;
+2. Click the "Register" button.
+
 ### Tasks
 ***
 
