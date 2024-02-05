@@ -23,8 +23,26 @@ Task List app is a simple application to help users manage their daily tasks eff
 * Push notification: Users are reminded of tasks via push notification.
 
 ## Use cases
-* On the main page, you will see a list of existing tasks (if any);
-* To add a new task, click the "Add Task" button and fill out the form;
+
+### Tasks
+
+***
+#### List tasks
+##### Actor: User
+##### Preconditions: The user is authenticated in the system.
+##### Basic flow:
+1. On the main page, you will see a list of existing tasks (if any);
+***
+
+#### Create task
+##### Actor: User
+##### Preconditions: The user is authenticated in the system.
+##### Basic flow:
+1. Click the "Add Task" button;
+2. Fill in the **title**, **description** and **date** fields on the form;
+3. Click the "Save" button;
+
+***
 * To edit a new task, click the "EditTask" button and fill out the form;
 * To mark a task as complete, click the check button next to the task;
 * To remove a task, click the "Remove" button next to the task;
