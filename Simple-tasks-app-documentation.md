@@ -3,10 +3,15 @@
 Task List app is a simple application to help users manage their daily tasks efficiently.
 
 ## Main Features
-* Authentication: users authenticate themselves using email and password;
+### Authentication
+* Login: users authenticate themselves using email and password;
 * Registration: users register using email and password;
+* Logout: user must be able to log out of their account.
+
+### Tasks
+* List task: allows the user to list their own tasks;
 * Add Task: Allows users to add a new task to the list;
-* Edit Task: Edit title, content and date task;
+* Edit Task: Edit **title**, **content** and **date** task;
 * Mark Task as Complete: Allows users to mark a task as complete;
 * Remove Task: Allows users to remove a task from the list;
 * Tasks must be ordered from the nearest to the most distant date;
