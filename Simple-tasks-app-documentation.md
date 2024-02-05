@@ -1,1 +1,20 @@
-Welcome to the tasks wiki!
+# Introduction
+
+Task List app is a simple application to help users manage their daily tasks efficiently.
+
+## Main Features
+* Add Task: Allows users to add a new task to the list;
+* Edit Task: Edit title and content task;
+* Mark Task as Complete: Allows users to mark a task as complete;
+* Remove Task: Allows users to remove a task from the list.
+
+## Use
+* On the main page, you will see a list of existing tasks (if any).
+* To add a new task, click the "Add Task" button and fill out the form.
+* To edit a new task, click the "EditTask" button and fill out the form.
+* To mark a task as complete, click the check button next to the task.
+* To remove a task, click the "Remove" button next to the task.
+
+## Iframes
+
+![Iframes](https://raw.githubusercontent.com/MatheusHonorato/tasks/feature/initial-repository-documentation/iframe.png)
