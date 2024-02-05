@@ -31,7 +31,7 @@ Task List app is a simple application to help users manage their daily tasks eff
 ##### Actor: User
 ##### Preconditions: The user is authenticated in the system.
 ##### Basic flow:
-1. On the main page, you will see a list of existing tasks (if any);
+1. On the main page, you will see a list of existing tasks (if any).
 ***
 
 #### Create task
@@ -40,7 +40,7 @@ Task List app is a simple application to help users manage their daily tasks eff
 ##### Basic flow:
 1. Click the "Add Task" button;
 2. Fill in the **title**, **content** and **date** fields on the form;
-3. Click the "Save" button;
+3. Click the "Save" button.
 ***
 
 #### Edit task
@@ -49,21 +49,21 @@ Task List app is a simple application to help users manage their daily tasks eff
 ##### Basic flow:
 1. Click the "Edit Task" button;
 2. Fill in the **title**, **content** and **date** fields on the form;
-3. Click the "Save" button;
+3. Click the "Save" button.
 ***
 
 #### Complete task
 ##### Actor: User
 ##### Preconditions: The user is authenticated in the system.
 ##### Basic flow:
-1. Click the "Complete" button;
+1. Click the "Complete" button.
 ***
 
 #### Remove task
 ##### Actor: User
 ##### Preconditions: The user is authenticated in the system.
 ##### Basic flow:
-1. Click the "Remove" button;
+1. Click the "Remove" button.
 ***
 
 ## Iframes
