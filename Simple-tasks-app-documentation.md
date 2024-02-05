@@ -39,7 +39,7 @@ Task List app is a simple application to help users manage their daily tasks eff
 ##### Preconditions: The user is authenticated in the system.
 ##### Basic flow:
 1. Click the "Add Task" button;
-2. Fill in the **title**, **description** and **date** fields on the form;
+2. Fill in the **title**, **content** and **date** fields on the form;
 3. Click the "Save" button;
 
 ***
