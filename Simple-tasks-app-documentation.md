@@ -6,9 +6,11 @@ Task List app is a simple application to help users manage their daily tasks eff
 * Authentication: users authenticate themselves using email and password;
 * Registration: users register using email and password;
 * Add Task: Allows users to add a new task to the list;
-* Edit Task: Edit title and content task;
+* Edit Task: Edit title, content and date task;
 * Mark Task as Complete: Allows users to mark a task as complete;
 * Remove Task: Allows users to remove a task from the list;
+* Tasks must be ordered from the nearest to the most distant date;
+* Tasks with dates that have already passed must be disabled;
 * Push notification: Users are reminded of tasks via push notification.
 
 ## Use
@@ -16,7 +18,7 @@ Task List app is a simple application to help users manage their daily tasks eff
 * To add a new task, click the "Add Task" button and fill out the form;
 * To edit a new task, click the "EditTask" button and fill out the form;
 * To mark a task as complete, click the check button next to the task;
-* To remove a task, click the "Remove" button next to the task.
+* To remove a task, click the "Remove" button next to the task;
 
 ## Iframes
 
