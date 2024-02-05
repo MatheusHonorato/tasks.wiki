@@ -56,7 +56,7 @@ Task List app is a simple application to help users manage their daily tasks eff
 ##### Actor: User
 ##### Preconditions: The user is authenticated in the system.
 ##### Basic flow:
-1. Click the "Complete" button.
+1. Click the "Checkbox" button.
 ***
 
 #### Remove task
