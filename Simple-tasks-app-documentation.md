@@ -8,6 +8,7 @@ Task List app is a simple application to help users manage their daily tasks eff
 * Registration: users register using email and password;
 * Logout: user must be able to log out of their account;
 * Remove: user must be able to remove their own account;
+* Verify email: user must receive email to confirm account;
 * Two-factor: authentication must implement two-factor;
 * Restore password: user restores password via email.
 
