@@ -41,6 +41,26 @@ Task List app is a simple application to help users manage their daily tasks eff
 1. Fill in the **e-mail**, **password** fields on the form;
 2. Click the "Register" button.
 
+***
+#### Logout
+##### Actor: User
+##### Basic flow:
+1. Click the "Logout" button.
+
+***
+#### Remove
+##### Actor: User
+##### Basic flow:
+1. Click the "Remove account" button.
+
+***
+#### Restore password
+##### Actor: User
+##### Basic flow:
+1. Click the "Restore password" button;
+2. Open e-mail;
+3. Fill in the **new password** and **confirm password** fields on the form.
+
 ### Tasks
 ***
 
