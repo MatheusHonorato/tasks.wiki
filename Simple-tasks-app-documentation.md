@@ -22,7 +22,7 @@ Task List app is a simple application to help users manage their daily tasks eff
 * Tasks with dates that have already passed must be disabled;
 * Push notification: Users are reminded of tasks via push notification.
 
-## Use
+## Use cases
 * On the main page, you will see a list of existing tasks (if any);
 * To add a new task, click the "Add Task" button and fill out the form;
 * To edit a new task, click the "EditTask" button and fill out the form;
